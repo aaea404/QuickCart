@@ -1,0 +1,11 @@
+# type,name,price,stock,extra fields...
+Electronics,Desk Fan,120.0,45,12
+Smartphone,Galaxy S24,3500.0,10,24,Android,256
+Clothing,Cotton T-Shirt,85.0,100,M,Cotton
+Grocery,Rice Bag,45.0,60,10.0
+Dairy,Fresh Milk,8.0,30,1.0,2026-12-20,true
+Clothing,Wool Scarf,abc,20,L,Wool
+Toy,Robot Kit,150.0,5
+Dairy,Laban,5.5,40,1.0,2026-11-30
+Dairy,Yogurt Cup,3.5,50,0.2,2025-08-01,true
+Smartphone,iPhone 16,4200.0,1,12,iOS,128

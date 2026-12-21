@@ -1,0 +1,21 @@
+# Java build output
+/bin/
+/out/
+/target/
+*.class
+
+# IDE configuration
+.idea/
+*.iml
+.classpath
+.project
+.settings/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Application output
+/receipts/
+*.log
+
